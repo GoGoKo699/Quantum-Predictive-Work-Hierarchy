@@ -52,14 +52,14 @@ w_t=\ln 2-S(A_t)+I(M_t:A_t)
      +S(M_{t+1})-S(M_t).
 ```
 
-Here $`I(U:V)=S(U)+S(V)-S(UV)`$. Classical records are included in both memory entropies. At fixed machine size the last two terms telescope to a bounded total. Thus each machine has mean value equal to the memoryless baseline plus its mean predictive information,
+Here $`I(U:V)=S(U)+S(V)-S(UV)`$. Classical records are included in both memory entropies. At fixed machine size the last two terms telescope to a bounded total. With independent thermal outputs each machine therefore has mean value equal to the memoryless baseline plus its mean predictive information,
 
 ```math
 \overline w=\ln 2-S(A_1)+
 \lim_{n\to\infty}\frac{1}{n}\sum_{t=1}^n I(M_t:A_t).
 ```
 
-Take the long-run mean first, then the supremum over machines. This order prevents a growing uncharged tape from absorbing entropy. The value measures a mean free-energy change. Operational realizations in the cited work have separate assumptions about learning or parallel copies. No claim of attaining this value step by step with one engine is needed.
+For any other output this expression is an upper bound. Take the long-run mean first, then the supremum over machines. This order prevents a growing uncharged tape from absorbing entropy. The value measures a mean free-energy change. Operational realizations in the cited work have separate assumptions about learning or parallel copies. No claim of attaining this value step by step with one engine is needed.
 
 ### Existence of the mean
 

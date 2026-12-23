@@ -1,0 +1,22 @@
+# Quantum Predictive Work Hierarchy
+
+A stationary symmetric binary Markov chain selects one of two known qubit emissions. A causal engine with finite classical memory and D coherent dimensions optimizes mean free-energy decrease. Every extra qubit strictly increases the supremum exactly for noncommuting emissions and a random, temporally correlated bit.
+
+## Scientific routes
+
+- [Overview](README.md) gives the theorem, receiver and examples.
+- [Proof map](science/README.md) orders the argument.
+- [Model](science/model.md) fixes access, units, thermal outputs and order of limits.
+- [Window](science/window.md) proves a uniform gap with any finite classical record and gives the pure rank bound.
+- [Ratios](science/mixed.md) treats noisy signals, singular cases and spectral collisions.
+- [Delay](science/delay.md) lifts recovery to the future and separates optimized mean values.
+- [Ceiling](science/limits.md) bounds the buffer error and resolves the commuting and deterministic cases.
+
+## Study and validation
+
+- [Map](learning/MILESTONES.md) contains M01–M30 in dependency order.
+- [Bridge](learning/WATROUS_BRIDGE.md) works through the two-carrier example using Watrous.
+- [Prior work](references/README.md) separates inherited results from the strict hierarchy.
+- [Checks](verification/README.md) explains both NumPy programs.
+
+Distinguish the mean work value from single-run delivery. Buffer values are examples. Neither the optimal finite-memory controller nor the asymptotic spacing of optima is determined.
