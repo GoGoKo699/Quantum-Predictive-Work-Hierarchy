@@ -20,6 +20,10 @@ The new comparison is between two **optimized** classes that can both use cohere
 
 1. [Fawzi and Renner](https://arxiv.org/abs/1410.0664) relate conditional mutual information to recovery fidelity. The delay proof applies their result to an isometric extension, uses root fidelity, and converts the bound to natural logarithms.
 2. [Winter, Lemma 2](https://arxiv.org/pdf/1507.07775) controls conditional entropy using the dimension of the unconditioned system. In the window comparison that system is the next qubit, regardless of the amount of memory.
-3. [Watrous, 2018](https://cs.uwaterloo.ca/`watrous/TQI/) supplies the background on channels, entropy and fidelity. The [learning bridge](../learning/WATROUS_BRIDGE.md) specifies the sections and notation.
+3. [Watrous, 2018](https://cs.uwaterloo.ca/~watrous/TQI/) supplies the background on channels, entropy and fidelity. The [learning bridge](../learning/WATROUS_BRIDGE.md) specifies the sections and notation.
 
 The comparison concerns these models and results. It does not claim an exhaustive priority search. The numerical examples test particular receivers and finite matrices.
+
+## Prediction with a reporting deadline
+
+[Quantum Tracking Latency](https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/258b0f6460a5842eafd72ee40a16338e965ec725/science/prediction.md) supplies the one-tick instrument, sharp error coefficient and proof that equality fixes the surviving overlaps. The [work calculation](../science/tracking.md) applies the conditional-entropy convention to this constrained problem. The delayed test at zero furnishes a comparison value. Its optimality for unrestricted prediction is unnecessary.

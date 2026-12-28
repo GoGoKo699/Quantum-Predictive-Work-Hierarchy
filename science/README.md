@@ -11,3 +11,7 @@ A short source description can conceal a long predictive history. The generator 
 5. **[Locate the ceiling](limits.md).** A rolling buffer approaches the entropy-rate value exponentially in the number of stored qubits for fixed mixing probability. A common measurement basis or a predictable hidden trajectory changes what classical records can do.
 
 The [finite examples](../verification/README.md) measure gains of explicit machines. They illustrate the argument without assuming those machines are optimal.
+
+## Add a reporting constraint
+
+With [one-tick reports](tracking.md), predicting the next carrier and identifying the previous sign use the same memory. Work through the two small spectra to see why even unrestricted finite memory cannot keep the delayed test's work coefficient at the optimal tracking slope.
