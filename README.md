@@ -20,6 +20,10 @@ A single update can lose nothing. The key result is that **within every sufficie
 
 [Gerhold and Fiderer](https://arxiv.org/abs/2612.29371) established the work–prediction identity and a one-qubit advantage over all finite classical memories for the pure-state source. Here the improvement continues at every doubling of quantum dimension. Its exact size remains open. The work convention concerns a mean free-energy change with degenerate endpoint Hamiltonians. It does not guarantee that a single engine delivers that value at each tick.
 
+## What if the engine must also report a sign?
+
+[Quantum Tracking Latency](https://github.com/GoGoKo699/Quantum-Tracking-Latency) requires an answer about the preceding sign at every tick. For the pure signals below, the best tracking error forces a loss of at least $`0.19586488`$ nats per expected flip in the rare-switch limit compared with a delayed test. One qubit attains this bound. The [work calculation](science/tracking.md) explains why retaining more records cannot remove the loss.
+
 ## Read and reproduce
 
 | Start with | Go to |
@@ -36,6 +40,7 @@ With Python 3 and NumPy installed, run
 ```sh
 python3 verification/check.py
 python3 verification/ratios.py
+python3 verification/tracking.py
 ```
 
 For a switch probability of one quarter and signals $`|0\rangle`$ and $`|+\rangle`$, a buffer storing the latest qubit gives about **0.32947** per carrier. Storing the last two gives **0.33280**. These are achievable buffer values. The proof compares the full classes of machines.

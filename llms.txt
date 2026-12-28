@@ -17,6 +17,7 @@ A stationary symmetric binary Markov chain selects one of two known qubit emissi
 - [Map](learning/MILESTONES.md) contains M01–M30 in dependency order.
 - [Bridge](learning/WATROUS_BRIDGE.md) works through the two-carrier example using Watrous.
 - [Prior work](references/README.md) separates inherited results from the strict hierarchy.
-- [Checks](verification/README.md) explains both NumPy programs.
+- [Checks](verification/README.md) explains the NumPy programs.
 
 Distinguish the mean work value from single-run delivery. Buffer values are examples. Neither the optimal finite-memory controller nor the asymptotic spacing of optima is determined.
+- [Prediction under one-tick reporting](science/tracking.md) derives the constrained endpoint. [Stationary test](verification/tracking.py) checks the timings and both coefficients.

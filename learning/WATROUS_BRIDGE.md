@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Milestones](MILESTONES.md) · [Science](../science/README.md)
 
-The educational anchor is John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/`watrous/TQI/) (Cambridge, 2018). Section and theorem numbers refer to the [author's standard-layout manuscript](https://cs.uwaterloo.ca/`watrous/TQI/TQI.pdf). You can start with a pair of qubits and consult the sections below as needed.
+The educational anchor is John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/~watrous/TQI/) (Cambridge, 2018). Section and theorem numbers refer to the [author's standard-layout manuscript](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf). You can start with a pair of qubits and consult the sections below as needed.
 
 ## M01–M06 · Build a two-carrier state
 
@@ -44,3 +44,9 @@ Review §3.2.3, particularly Theorem 3.33 on fidelity and trace distance. Two ad
 The delicate point is which reference is preserved. Recovery initially protects only the next qubit. The [dual matrices](../science/delay.md) separate errors for each hidden bit, so the corresponding conditional futures can replace that qubit. This allows the recoveries to be composed backwards over a whole window. If all updates were arbitrarily good, the recovered window would contradict the rank requirement.
 
 Finally, trace both sides of the [ceiling estimate](../science/limits.md). A shift register exploits recent inputs. The random reset in the transition reduces the value of everything older. Together these explain how strict improvements at every finite size coexist with a finite ceiling.
+
+## M30 · Read the clock before taking entropy
+
+For the [reporting constraint](../science/tracking.md), use Watrous §§2.2–2.3 for the instrument and [Theorems 5.35–5.36](https://cs.uwaterloo.ca/~watrous/TQI/TQI.5.pdf) for data processing. Draw two input boundaries. At the first, the memory predicts the carrier about to arrive. At the second, it already contains the result used to report the earlier sign. Using this later memory to score the earlier arrival gives the predictor information it did not yet have.
+
+Start with the delayed test. Its two small joint eigenvalues have slopes one plus and one minus the overlap. Their sum is two, while the memory's small eigenvalue has slope one. Subtract the entropies. Explain which term survives when comparing with a receiver that makes fewer mistakes.

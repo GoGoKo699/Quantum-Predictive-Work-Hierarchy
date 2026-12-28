@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Watrous bridge](WATROUS_BRIDGE.md) · [Proof map](../science/README.md)
 
-The first 11 questions build a common language for the source, the receiver and the work account. The next 19 follow the proof from a single delayed update through the two rank arguments to the optimized long-run result. The section numbers point to [Watrous, 2018](https://cs.uwaterloo.ca/`watrous/TQI/). Each linked science page supplies the application.
+The first 11 questions build a common language for the source, the receiver and the work account. The next 19 follow the proof from a single delayed update through the two rank arguments to the optimized long-run result. The section numbers point to [Watrous, 2018](https://cs.uwaterloo.ca/~watrous/TQI/). Each linked science page supplies the application.
 
 ## Background and preliminaries
 
@@ -187,3 +187,5 @@ Builds on M02, M03, M28 · Watrous §2.3, 5.2 · [Ceiling and exceptions](../sci
 Combine physical access, strict optimized gains, the shrinking residual and the exceptions. State which optimal finite-memory values remain unknown.
 
 Builds on M11, M27, M28, M29 · Watrous §2.2, 5.2 · [Work model](../science/model.md)
+
+Now impose a [one-tick deadline](../science/tracking.md). Use the M07–M13 entropy account to recover both work coefficients and explain why the delay proof alone does not guarantee compatibility with the deadline.

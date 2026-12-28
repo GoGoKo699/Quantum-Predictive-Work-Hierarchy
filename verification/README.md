@@ -72,3 +72,7 @@ With a trivial initial register and a stationary bit, the script enumerates all 
 Each entry gives the number of distinct eigenvalues followed by the number of eigenspaces with nonzero overlap with a selected right eigenvector. The script selects a largest-eigenvalue vector for two full-rank states and the all-`b` word for the mixed/pure pair. It also checks the rank of the vectors obtained by applying the adjoints of the spectral idempotents to that vector. Comparisons use absolute tolerance `1e-9`.
 
 At four carriers the commuting pair has 16 distinct values, but the selected vector meets only one eigenspace. This illustrates why the [rank argument](../science/mixed.md) needs nonorthogonality. The observed counts for these examples give no universal growth law.
+
+## Reproduce the simultaneous scores
+
+Run `python3 verification/tracking.py` with NumPy. The [program](tracking.py) solves an eight-component fixed-point equation with a trace constraint at three flip probabilities. It checks the previous sign after the update and computes the conditional entropy from the joint state before the update. At a flip probability of $`10^{-7}`$, the scaled work coefficients are approximately 0.357442 and 0.553306, approaching 0.357438 and 0.553303. The program also checks the silent Gram matrix against tails of click amplitudes. These are finite numerical checks of the [two explicit receivers](../science/tracking.md). The bound for all instruments uses the analytic equality argument.
